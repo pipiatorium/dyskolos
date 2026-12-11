@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-KC8EH70GP0"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag('js', new Date());
+
+            gtag('config', 'G-KC8EH70GP0');
+        </script>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Μάξιμος ὁ Ζωγράφος καὶ ἡ Γεγραμμένη Ναῦς | Ἀττικαὶ Ἱστορίαι</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+        <style>
+            body {
+                font-family: "Gentium Plus", serif;
+                font-weight: 400;
+                font-style: normal;
+            }
+
+            /* Container */
+            .story-container {
+                max-width: 800px;
+                margin: 0 auto;
+                padding: 0 20px;
+                position: relative;
+            }
+
+            @media (max-width: 768px) {
+                .story-container {
+                    padding: 0 5px;
+                }
+                .story-headline {
+                    font-size: 2.2rem;
+                }
+            }
+
+            /* Header */
+            .story-header {
+                margin-bottom: 25px;
+                text-align: center;
+            }
+
+            .story-headline {
+                font-size: 2.2rem;
+                margin-bottom: 10px;
+                line-height: 1.1;
+            }
+
+            .story-date {
+                font-size: 0.9rem;
+            }
+
+            /* Meta */
+            .story-meta {
+                font-style: italic;
+                color: var(--color-dark-gray, #555);
+                margin-bottom: 15px;
+            }
+
+            /* Body text */
+            .text {
+                line-height: 1.6;
+                font-size: 1.4rem;
+                padding: 0.5rem 0.75rem 0.5rem 1.5rem;
+                margin-bottom: 0.5rem;
+                text-align: justify;
+                -webkit-hyphens: auto;
+                -ms-hyphens: auto;
+                hyphens: auto;
+            }
+
+            @media (max-width: 768px) {
+                .text {
+                    text-align: left !important;
+                }
+            }
+
+            /* Highlighted word with tooltip */
+            .highlighted-word {
+                background-color: rgba(255, 255, 220, 0.3);
+                border-bottom: 1px dotted #aaa;
+                position: relative;
+                cursor: pointer;
+                display: inline-block;
+            }
+
+            /* Tooltip */
+            .tooltip {
+                visibility: hidden;
+                position: absolute;
+                bottom: 125%;
+                left: 50%;
+                transform: translateX(-50%);
+                background-color: #f7eac9;
+                color: #8b0000;
+                text-align: center;
+                padding: 8px 12px;
+                border-radius: 10px;
+                font-size: 0.85rem;
+                white-space: normal;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+                z-index: 1;
+                opacity: 0;
+                transition: opacity 0.3s;
+                max-width: 90vw;
+                min-width: 160px;
+                word-wrap: break-word;
+                font-family: 'Georgia', serif;
+                font-weight: 600;
+            }
+
+            .tooltip::after {
+                content: "";
+                position: absolute;
+                top: 100%;
+                left: 50%;
+                margin-left: -5px;
+                border-width: 5px;
+                border-style: solid;
+                border-color: #f9f9f9 transparent transparent transparent;
+            }
+
+            /* Show tooltip on hover */
+            .highlighted-word:hover .tooltip, .highlighted-word:focus .tooltip {
+                visibility: visible;
+                opacity: 1;
+            }
+
+            /* Responsive tooltip adjustments */
+            @media (max-width: 768px) {
+                .tooltip {
+                    white-space: normal;
+                    max-width: calc(100vw - 30px);
+                    left: 50%;
+                    transform: translateX(-50%);
+                }
+
+                .highlighted-word .tooltip {
+                    right: auto;
+                    left: 50%;
+                    transform: translateX(-50%);
+                }
+            }
+
+            /* Back link */
+            .back-link {
+                display: inline-block;
+                margin-top: 10px;
+                margin-bottom: 20px;
+                font-weight: 600;
+                text-decoration: none;
+                color: #ea2d2d;
+            }
+
+            .back-link:hover {
+                text-decoration: underline;
+            }
+
+            /* Smooth scrolling */
+            html {
+                scroll-behavior: smooth;
+            }
+
+            /* Continue reading anchor */
+            #continue-reading {
+                scroll-margin-top: 20px;
+            }
+
+            /* Site description */
+            .site-description {
+                font-family: 'GFS Didot', serif;
+                font-size: 1.4rem;
+                letter-spacing: 0.05em;
+                color: #d4b96e;
+                text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+                margin: 0.5rem 0;
+                font-weight: 400;
+                border-bottom: 1px solid rgba(212, 185, 110, 0.3);
+                padding-bottom: 0.5rem;
+                font-style: italic;
+            }
+
+            /* Rainbow donate button */
+            .tool-btn {
+                background: linear-gradient(124deg, #ff2400, #e81d1d, #e8b71d, #e3e81d, #1de840, #1ddde8, #2b1de8, #dd00f3, #dd00f3);
+                background-size: 1800% 1800%;
+                color: white;
+                animation: rainbow 8s ease infinite;
+                border-radius: 8px;
+                padding: 10px 18px;
+                font-size: 14px;
+            }
+
+            @keyframes rainbow {
+                0% {
+                    background-position: 0% 82%;
+                }
+
+                50% {
+                    background-position: 100% 19%;
+                }
+
+                100% {
+                    background-position: 0% 82%;
+                }
+            }
+
+            .tool-btn:hover {
+                animation: rainbow 2s ease infinite;
+            }
+
+            /* Social icons */
+            .social-buttons {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 20px;
+                flex-wrap: wrap;
+                margin-top: 15px;
+            }
+
+            .social-icon {
+                width: 40px;
+                height: 40px;
+                transition: transform 0.3s ease;
+                filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.5));
+            }
+
+            @media (prefers-color-scheme: dark) {
+                .social-icon {
+                    filter: invert(1) drop-shadow(0 0 1px rgba(0, 0, 0, 0.5));
+                }
+            }
+
+            .social-icon:hover {
+                transform: scale(1.1);
+            }
+
+            * {
+                text-size-adjust: 100%;
+                -webkit-text-size-adjust: 100%;
+                -moz-text-size-adjust: 100%;
+                -ms-text-size-adjust: 100%;
+            }
+
+            /* Footer */
+            footer {
+                margin-bottom: 30px;
+                padding-bottom: 30px;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <article class="story-container">
+                <header class="story-header">
+                    <h1 class="story-headline">Μάξιμος ὁ Ζωγράφος καὶ ἡ Γεγραμμένη Ναῦς</h1>
+                    <div class="story-meta">
+                        <span class="author">ὑπὸ ΚΛΑΥΔΙΟΥ</span>
+                        <br>
+                        <span class="story-date"><span class="story-date" title="Ποσειδεῶνος δευτέρᾳ ἱσταμένου, Ὀλυμπιάδος ψαʹ ἔτει δευτέρῳ">Ποσειδεών 2, 2026</span></span>
+                    </div>
+                </header>
+                
+        <div class="text greek" id="continue-reading">
+            Ὦ ἄνδρες Ἀθηναῖοι, οἱ μὲν Ἐγεσταίων πρέσβεις φιάλας χρυσᾶς ὑμῖν ἐπιδεικνύουσι καὶ ἀργύριον πολύ, καί φασιν ἕτοιμα εἶναι χρήματα ἐν τοῖς ἱεροῖς. Ὑμεῖς δὲ ἀκούοντες <span class="highlighted-word">ἐπαίρεσθε<span class="tooltip">efferimini (ἐνεστ. ὁριστ. μέσ./παθ. β' πλ.) — a verbo 'ἐπαίρω' (ἐπί + αἴρω). Hic translate dicitur: animo elati estis, spe inflamini.</span></span> ὥσπερ πατὴρ <span class="highlighted-word">ᾧ πλούσιος μνηστὴρ ἥκει<span class="tooltip">cui dives procus advenit (ἀναφ. ἀντων. δοτ. ἑν. ἀρσ. + ἐνεστ. ὁριστ. ἐνεργ. γ' ἑν.) — 'μνηστήρ' est is qui virginem in matrimonium petit. 'ἥκω' praesens est, sed sensum perfecti habet: advenit et adest.</span></span>. Ἐγὼ δὲ μακρὸν μὲν λόγον οὐκ <span class="highlighted-word">ἐρῶ<span class="tooltip">dicam (μέλλ. ὁριστ. ἐνεργ. α' ἑν.) — futurum Atticum verbi 'λέγω' (ex themate ἐρ-/ῥη-). Non confundendum cum 'ἐρῶ' (amo), quod a verbo 'ἐράω' venit.</span></span>, <span class="highlighted-word">χρείαν<span class="tooltip">chriam (οὐσ. αἰτ. ἑν. θηλ.) — a nomine 'χρεία'. Est narratiuncula brevis de dicto factove alicuius, ad usum vitae utilis.</span></span> δὲ μίαν διηγήσομαι, ἣν πολλοὶ τῶν ἐν Πειραιεῖ οἰκούντων ἴσασιν.
+        </div>
+        
+        <div class="text greek">
+            Μάξιμος γὰρ ὁ ζωγράφος, ὁ τοὺς ὀφθαλμοὺς ταῖς πρῴραις ἐγγράφων, θυγατέρα εἶχεν <span class="highlighted-word">ὡραίαν γάμου<span class="tooltip">nubilem (ἐπίθ. αἰτ. ἑν. θηλ. + γεν. ἑν. ἀρσ.) — 'ὡραῖος' cum genitivo significat aetate maturum ad aliquid. Hic: virgo aetate ad nuptias apta.</span></span>. Ταύτην <span class="highlighted-word">ᾔτει<span class="tooltip">petebat (παρατ. ὁριστ. ἐνεργ. γ' ἑν.) — a verbo 'αἰτέω'. Hic: puellam in matrimonium petebat. Imperfectum actionem nondum perfectam significat.</span></span> ναύκληρός τις ξένος, ἄρτι εἰς τὸν Κάνθαρον <span class="highlighted-word">καταπεπλευκώς<span class="tooltip">qui navi appulerat (μτχ. παρακ. ἐνεργ. ὀνομ. ἑν. ἀρσ.) — a verbo 'καταπλέω' (κατά + πλέω). Significat in portum navigare; 'Κάνθαρος' erat pars portus Piraeei.</span></span>, ἀνὴρ λαμπρὸς καὶ πολλὰ ὑπισχνούμενος. Καὶ ἐπέδειξε τῷ Μαξίμῳ τὴν ναῦν ἐν τῷ λιμένι ὁρμοῦσαν, καλλίστην ἰδεῖν· ἡ μὲν γὰρ πρῷρα <span class="highlighted-word">μίλτῳ ἐκεκόσμητο<span class="tooltip">minio ornata erat (οὐσ. δοτ. ἑν. θηλ. (δοτ. ὀργανική) + ὑπερσ. ὁριστ. παθ. γ' ἑν.) — 'μίλτος' est pigmentum rubrum; 'ἐκεκόσμητο' est plusquamperfectum verbi 'κοσμέω' cum augmento et reduplicatione.</span></span>, ἡ δὲ πρύμνα ὥσπερ χρυσῷ ἔστιλβεν. «Τοιαύτην», ἔφη, «ἔχω ναῦν, καὶ ἑτέρας τρεῖς ἐν Σικελίᾳ· προικὸς δὲ οὐδὲν δέομαι.»
+        </div>
+        
+        <div class="text greek">
+            Ἡ μὲν οὖν γυνὴ τοῦ Μαξίμου καὶ οἱ συγγενεῖς πάντες ἐκέλευον αὐτὸν εὐθὺς <span class="highlighted-word">ἐγγυᾶν<span class="tooltip">despondere (ἀπαρ. ἐνεστ. ἐνεργ.) — a verbo 'ἐγγυάω' (forma contracta ex -άειν). Est verbum iuridicum: filiam viro sollemniter despondere.</span></span> τὴν κόρην, καὶ ἤδη περὶ τῶν γαμηλίων ἐβουλεύοντο. Ὁ δὲ Μάξιμος ἐβούλετο μὲν σφόδρα πλουσίῳ ἀνδρὶ τὴν θυγατέρα <span class="highlighted-word">ἐκδοῦναι<span class="tooltip">nuptum dare (ἀπαρ. ἀορ. β' ἐνεργ.) — a verbo 'ἐκδίδωμι' (ἐκ + δίδωμι). Hic: filiam viro in matrimonium collocare.</span></span>, οὐ μέντοι ῥᾳδίως ἐπίστευεν. Προσελθὼν δὲ τῇ νηί, οὐχ ὥσπερ οἱ ἄλλοι ἐθεᾶτο, ἀλλὰ τῷ ὄνυχι <span class="highlighted-word">ἀπέξυσε<span class="tooltip">abrasit (ἀορ. α' ὁριστ. ἐνεργ. γ' ἑν.) — a verbo 'ἀποξύω' (ἀπό + ξύω). Significat aliquid radendo auferre; hic colorem ungue a prora detraxit.</span></span> τῆς πρῴρας τὸ χρῶμα. Ὑπὸ δὲ τῷ χρώματι ξύλον ἐφάνη <span class="highlighted-word">σαπρὸν καὶ διάβροχον<span class="tooltip">putre et madidum (ἐπίθ. ὀνομ. ἑν. οὐδ.) — adiectiva cum 'ξύλον' congruentia. 'σαπρός' significat putrefactum; 'διάβροχος' significat aqua penitus imbutum.</span></span>, ὥστε ὁ ὄνυξ εἰσέδυ ὥσπερ εἰς τυρόν.
+        </div>
+        
+        <div class="text greek">
+            Ὁ δὲ ξένος <span class="highlighted-word">ἀγανακτῶν<span class="tooltip">indignans (μτχ. ἐνεστ. ἐνεργ. ὀνομ. ἑν. ἀρσ.) — a verbo 'ἀγανακτέω' (indignor, aegre fero); participium contractum animi motum hospitis exprimit</span></span>, «Τί ποιεῖς, <span class="highlighted-word">ὦ ἄνθρωπε<span class="tooltip">o homo (κλητ. ἑν. ἀρσ.) — vocativus cum interiectione 'ὦ'; hic cum quadam indignatione dictum</span></span>;» ἔφη· «<span class="highlighted-word">διαφθείρεις<span class="tooltip">corrumpis (ἐνεστ. ὁριστ. ἐνεργ. β' ἑν.) — verbum compositum ex 'διά' et 'φθείρω'; significat 'perdis, vitias'</span></span> <span class="highlighted-word">μου τὴν ναῦν<span class="tooltip">navem meam (ἀντων. ἐγκλιτ. γεν. ἑν. + αἰτ. ἑν. θηλ.) — 'μου' genetivus possessivus encliticus; 'ναῦν' accusativus nominis irregularis 'ναῦς, νεώς'</span></span>.»
+        </div>
+        
+        <div class="text greek">
+            «Οὐκ <span class="highlighted-word">ἔγωγε<span class="tooltip">ego quidem (ἀντων. προσωπ. ὀνομ. ἑν. + μόριον 'γε') — pronomen 'ἐγώ' cum particula 'γε' coniunctum; vim emphaticam habet: 'non ego certe'</span></span>», <span class="highlighted-word">ἦ δ᾽ ὅς<span class="tooltip">inquit ille (παρατ. ὁριστ. γ' ἑν. (ἠμί) + ἀντων. δεικτ. ὀνομ. ἑν. ἀρσ.) — formula sermonis ad Platonis usum; 'ὅς' hic pro pronomine demonstrativo ponitur</span></span>, «ἀλλ᾽ ἡ θάλαττα <span class="highlighted-word">πάλαι διέφθαρκεν<span class="tooltip">iam pridem corrupit (παρακ. ὁριστ. ἐνεργ. γ' ἑν.) — perfectum verbi 'διαφθείρω' cum adverbio 'πάλαι'; statum ex re olim facta manentem indicat</span></span>· ἐγὼ δὲ μόνον <span class="highlighted-word">δηλῶ<span class="tooltip">ostendo (ἐνεστ. ὁριστ. ἐνεργ. α' ἑν.) — a verbo contracto 'δηλόω' (manifestum facio, patefacio)</span></span>.»
+        </div>
+        
+        <div class="text greek">
+            «Ἀλλ᾽ ὅ γε χρυσὸς ἀληθής ἐστιν», ἔφασαν οἱ συγγενεῖς. Ὁ δὲ καὶ τὴν πρύμναν <span class="highlighted-word">ἀπέξυσε<span class="tooltip">derasit (ἀορ. ὁριστ. ἐνεργ. γ' ἑν.) — a verbo 'ἀποξύω' (abrado, derado), composito ex 'ἀπό' et 'ξύω'; augmentum post praepositionem positum est</span></span>. Καὶ <span class="highlighted-word">ξανθὸν χρῶμα<span class="tooltip">pigmentum flavum (ὀνομ. ἑν. οὐδ.) — praedicativum ad 'ἦν'; 'χρῶμα, -ατος' hic non colorem modo sed ipsum pigmentum significat</span></span> ἦν, οὐ χρυσός, οἷον αὐτὸς ὁ Μάξιμος <span class="highlighted-word">τοῖς ναυκλήροις<span class="tooltip">navium dominis (δοτ. πλ. ἀρσ.) — dativus obiecti indirecti ad 'πωλεῖ'; 'ναύκληρος' est navis dominus vel magister</span></span> πωλεῖ <span class="highlighted-word">δραχμῆς τὴν κοτύλην<span class="tooltip">drachma singulas heminas (γεν. τιμῆς + αἰτ. ἑν. θηλ.) — 'δραχμῆς' genetivus pretii; articulus 'τήν' vim distributivam habet: 'drachma in singulas heminas'; 'κοτύλη' est mensura liquidorum</span></span>.
+        </div>
+        
+        <div class="text greek">
+            Τότε δὴ ὁ Μάξιμος πρὸς τὸν ξένον εἶπε· «<span class="highlighted-word">Τριάκοντα ἔτη<span class="tooltip">triginta annos (αἰτ. πλ. οὐδ., αἰτ. χρόνου) — accusativus temporis spatium indicans. Cum praesenti ψεύδομαι significat 'iam triginta annos mentior', id est actionem usque ad praesens continuatam.</span></span>, ὦ ξένε, <span class="highlighted-word">μισθοῦ ψεύδομαι<span class="tooltip">mercede mentior (μισθοῦ: γεν. ἑν. ἀρσ., γεν. τιμῆς; ψεύδομαι: ἐνεστ. ὁριστ. μέσ. α' ἑν.) — genetivus pretii: 'pro mercede, mercedis causa'. Verbum ψεύδομαι deponens est. Pictor fatetur se arte sua mercedis gratia fallere.</span></span> <span class="highlighted-word">τοῖς χρώμασιν<span class="tooltip">coloribus (δοτ. πλ. οὐδ., δοτ. ὀργανική) — dativus instrumenti a nomine τὸ χρῶμα. Pictor coloribus tamquam instrumento mendacii utitur.</span></span>· τὴν δὲ θυγατέρα <span class="highlighted-word">οὐκ ἐκδώσω χρώμασιν<span class="tooltip">non nuptum dabo coloribus (ἐκδώσω: μέλλ. ὁριστ. ἐνεργ. α' ἑν.; χρώμασιν: δοτ. πλ. οὐδ., δοτ. προσωπική) — verbum ἐκδίδωμι de patre filiam in matrimonium dante. Hic χρώμασιν est dativus eius cui datur, ergo lusus verborum cum priore χρώμασιν: filiam non dabo viro qui solum colores ostendit.</span></span>.»
+        </div>
+        
+        <div class="text greek">
+            Καὶ ὁ μὲν ξένος <span class="highlighted-word">ἀπέπλευσε<span class="tooltip">navigando abiit (ἀορ. ὁριστ. ἐνεργ. γ' ἑν.) — a verbo ἀποπλέω, compositum ex ἀπό et πλέω: navi discedere, solvere.</span></span>, καί <span class="highlighted-word">φασιν αὐτὸν οὐδὲ Σούνιον παραπλεῦσαι<span class="tooltip">dicunt eum ne Sunium quidem praeternavigasse (παραπλεῦσαι: ἀορ. ἀπαρ. ἐνεργ.; αὐτόν: αἰτ. ὑποκειμένου) — oratio obliqua post φασί: accusativus cum infinitivo. Verbum παραπλέω significat 'praeter aliquid navigare'. Navis igitur iam ante Sunium promunturium submersa est.</span></span>. Ἡ δὲ κόρη ὕστερον <span class="highlighted-word">ἐγήματο κυβερνήτῃ<span class="tooltip">nupsit gubernatori (ἐγήματο: ἀορ. ὁριστ. μέσ. γ' ἑν.; κυβερνήτῃ: δοτ. ἑν. ἀρσ.) — a verbo γαμέω. Activum de viro uxorem ducente dicitur, medium cum dativo de muliere viro nubente.</span></span>, <span class="highlighted-word">πένητι μέν, ναῦν δὲ ἔχοντι στεγνήν<span class="tooltip">pauperi quidem, sed navem aquae imperviam habenti (πένητι: δοτ. ἑν. ἀρσ.; ἔχοντι: μτχ. ἐνεστ. ἐνεργ. δοτ. ἑν. ἀρσ.; στεγνήν: αἰτ. ἑν. θηλ.) — appositio ad κυβερνήτῃ cum oppositione μέν ... δέ. Adiectivum στεγνός significat 'tectus, aquam non admittens'. Opponitur navi pictae et rimosae.</span></span>.
+        </div>
+        
+        <div class="text greek">
+            Ταῦτ᾽ οὖν <span class="highlighted-word">ἐνθυμήθητε<span class="tooltip">animo reputate (ἀορ. προστ. παθ. β' πλ.) — a verbo deponenti ἐνθυμέομαι, cuius aoristus formam passivam habet. Significat 'in animo considerare'. Formula oratoria ad Athenienses.</span></span>, ὦ ἄνδρες Ἀθηναῖοι. Μέλλετε γὰρ καὶ ὑμεῖς ἐκδιδόναι οὐ θυγατέρα, ἀλλὰ τὰς τριήρεις καὶ τοὺς νέους, <span class="highlighted-word">ἀνδράσιν ἐπιδεικνῦσι φιάλας<span class="tooltip">viris pateras ostentantibus (ἐπιδεικνῦσι: μτχ. ἐνεστ. ἐνεργ. δοτ. πλ. ἀρσ.; φιάλας: αἰτ. πλ. θηλ.) — participium verbi ἐπιδείκνυμι, cum ἀνδράσιν congruens. Φιάλαι sunt paterae argenteae, dona quibus legati animos alliciunt, sicut hospes puppim pictam ostentabat.</span></span> ὥσπερ ἐκεῖνος τὴν πρύμναν. Μὴ οὖν <span class="highlighted-word">τὸ στίλβον<span class="tooltip">id quod splendet (μτχ. ἐνεστ. ἐνεργ. αἰτ. ἑν. οὐδ.) — participium substantive adhibitum a verbo στίλβω, 'fulgere, nitere'. Significat speciem nitidam, quae solam superficiem ostendit.</span></span> θαυμάζετε, μηδὲ τοῖς λόγοις τῶν πρέσβεων πιστεύετε. Πέμψατε δὲ ἄνδρας οἵτινες οὐ θεάσονται μόνον, ἀλλὰ καὶ ἀποξύσουσιν.
+        </div>
+        
+        <div class="text greek">
+            <span class="highlighted-word">Ἀποξύσατε<span class="tooltip">deradite (ἀορ. προστ. ἐνεργ. β' πλ.) — a verbo 'ἀποξύω' (ex 'ἀπό' et 'ξύω'): radendo auferre, pigmentum a tabula vel nave detrahere; imperativus aoristi actionem semel faciendam iubet</span></span> πρῶτον, <span class="highlighted-word">ὦ Ἀθηναῖοι<span class="tooltip">o Athenienses (κλητ. πλ. ἀρσ.) — formula oratorum usitata qua populus Atheniensis appellatur</span></span>· ἔπειτα <span class="highlighted-word">ἐγγυᾶτε<span class="tooltip">spondete (ἐνεστ. προστ. ἐνεργ. β' πλ.) — a verbo contracto 'ἐγγυάω' (ἐγγυάετε &gt; ἐγγυᾶτε): fidem praestare, pro re vadem vel sponsorem esse; hic: tum demum navem veram esse confirmate</span></span>.
+        </div>
+        
+                <a href="../index.html" class="back-link">← Πάλιν εἰς πάσας τὰς ἱστορίας</a>
+            </article>
+        </main>
+        <script>
+            // Add touch support for mobile devices
+            document.addEventListener('DOMContentLoaded', function() {
+                const highlightedWords = document.querySelectorAll('.highlighted-word');
+
+                // Function to position tooltip properly within viewport
+                function positionTooltip(word, tooltip) {
+                    // Get dimensions and positions
+                    const wordRect = word.getBoundingClientRect();
+                    const tooltipRect = tooltip.getBoundingClientRect();
+                    const viewportWidth = window.innerWidth;
+
+                    // Default position (centered above word)
+                    let leftPosition = '50%';
+                    let transform = 'translateX(-50%)';
+
+                    // Check if tooltip would go off the left edge
+                    if (wordRect.left + (wordRect.width / 2) - (tooltipRect.width / 2) < 10) {
+                        // Align tooltip with left edge plus some padding
+                        leftPosition = '0';
+                        transform = 'translateX(10px)';
+                    }// Check if tooltip would go off the right edge
+                    else if (wordRect.left + (wordRect.width / 2) + (tooltipRect.width / 2) > viewportWidth - 10) {
+                        // Align tooltip with right edge minus some padding
+                        leftPosition = '100%';
+                        transform = 'translateX(calc(-100% - 10px))';
+                    }
+
+                    // Apply positioning
+                    tooltip.style.left = leftPosition;
+                    tooltip.style.transform = transform;
+                }
+
+                // For mobile devices, toggle tooltip visibility on touch
+                if ('ontouchstart'in window || navigator.maxTouchPoints) {
+                    highlightedWords.forEach(word => {
+                        word.addEventListener('touchstart', function(e) {
+                            e.preventDefault();
+
+                            // Hide all other tooltips first
+                            highlightedWords.forEach(w => {
+                                if (w !== word) {
+                                    const tooltip = w.querySelector('.tooltip');
+                                    if (tooltip) {
+                                        tooltip.style.visibility = 'hidden';
+                                        tooltip.style.opacity = '0';
+                                    }
+                                }
+                            }
+                            );
+
+                            // Toggle current tooltip
+                            const tooltip = word.querySelector('.tooltip');
+                            if (tooltip) {
+                                if (tooltip.style.visibility === 'visible') {
+                                    tooltip.style.visibility = 'hidden';
+                                    tooltip.style.opacity = '0';
+                                } else {
+                                    // Position the tooltip before showing it
+                                    positionTooltip(word, tooltip);
+                                    tooltip.style.visibility = 'visible';
+                                    tooltip.style.opacity = '1';
+                                }
+                            }
+                        });
+                    }
+                    );
+
+                    // Close tooltips when tapping elsewhere
+                    document.addEventListener('touchstart', function(e) {
+                        if (!e.target.closest('.highlighted-word')) {
+                            highlightedWords.forEach(word => {
+                                const tooltip = word.querySelector('.tooltip');
+                                if (tooltip) {
+                                    tooltip.style.visibility = 'hidden';
+                                    tooltip.style.opacity = '0';
+                                }
+                            }
+                            );
+                        }
+                    });
+                } else {
+                    // For desktop devices, use hover
+                    highlightedWords.forEach(word => {
+                        const tooltip = word.querySelector('.tooltip');
+                        if (tooltip) {
+                            word.addEventListener('mouseenter', function() {
+                                positionTooltip(word, tooltip);
+                                tooltip.style.visibility = 'visible';
+                                tooltip.style.opacity = '1';
+                            });
+
+                            word.addEventListener('mouseleave', function() {
+                                tooltip.style.visibility = 'hidden';
+                                tooltip.style.opacity = '0';
+                            });
+                        }
+                    }
+                    );
+                }
+
+                // Also reposition on window resize
+                window.addEventListener('resize', function() {
+                    highlightedWords.forEach(word => {
+                        const tooltip = word.querySelector('.tooltip');
+                        if (tooltip && tooltip.style.visibility === 'visible') {
+                            positionTooltip(word, tooltip);
+                        }
+                    }
+                    );
+                });
+            });
+        </script>
+        <footer>
+            <div class="container">
+                <div style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+                    <div style="display: flex; justify-content: center; align-items: center; margin-bottom: 15px;">
+                        <button class="tool-btn" onclick="window.open('https://www.paypal.com/ncp/payment/PMWMHAY55RZSE', '_blank')" title="Donate!">Donate</button>
+                    </div>
+                    <div style="margin-bottom: 15px; text-align: center;">δείξατε ❤️ κοινοῦντες ἡμᾶς τοῖς φίλοις·</div>
+                    <div class="social-buttons">
+                        <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https://www.dyskolos.com&amp;title=Ἀττικαὶ%20Ἱστορίαι&amp;summary=Ἁπλαῖ%20ἱστορίαι%20τῆς%20Ἀττικῆς%20διαλέκτου" rel="noopener noreferrer" target="_blank">
+                            <img alt="Share on LinkedIn" class="social-icon" src="../assets/in.png"/>
+                        </a>
+                        <a href="https://www.facebook.com/sharer/sharer.php?u=https://www.dyskolos.com" rel="noopener noreferrer" target="_blank">
+                            <img alt="Share on Facebook" class="social-icon" src="../assets/fb.png"/>
+                        </a>
+                        <a href="https://twitter.com/intent/tweet?url=https://www.dyskolos.com&amp;text=Ἀττικαὶ%20Ἱστορίαι%20-%20Ἁπλαῖ%20ἱστορίαι%20τῆς%20Ἀττικῆς%20διαλέκτου" rel="noopener noreferrer" target="_blank">
+                            <img alt="Share on X" class="social-icon" src="../assets/x.png"/>
+                        </a>
+                        <a href="https://telegram.me/share/url?url=https://www.dyskolos.com&amp;text=Ἀττικαὶ%20Ἱστορίαι%20-%20Ἁπλαῖ%20ἱστορίαι%20τῆς%20Ἀττικῆς%20διαλέκτου" rel="noopener noreferrer" target="_blank">
+                            <img alt="Share on Telegram" class="social-icon" src="../assets/inst.png"/>
+                        </a>
+                        <a href="javascript:void(0)">
+                            <img alt="YouTube" class="social-icon" src="../assets/yt.png"/>
+                        </a>
+                    </div>
+                    <p style="margin-top: 15px; text-align: center;">©2025 Ἀττικαὶ Ἱστορίαι</p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
